@@ -1,0 +1,22 @@
+export const synths: string[] = [
+  "8-bit Chiptune", "Absynth Atmospheric", "Acid Squleches", "Additive Synthesis", "Analog Hi-Hats",
+  "Analog Kick Drum", "Analog Snare", "ARP 2600 FX", "Arpeggiated Chords", "Arturia Pigments Granular",
+  "Berghain Rumble Kick", "Braam FX", "Brown Noise", "Buchla Easel", "Choral Pad",
+  "Cinematic Pulse", "Color Bass", "Cross-Modulation FX", "CS-80 Vangelis", "Cyberpunk Lead",
+  "Dark Synth Drone", "Deep House Pad", "Detuned Square Lead", "Distorted Lead", "Diva Analog Lead",
+  "Donk Bass", "Drill Bass Glide", "Dub Techno Chord", "DX7 Electric Piano", "Ethereal Pad",
+  "Eurorack Drone", "FM8 Bell Tone", "Filtered Saw Pad", "Formant/Vocal Synth", "Future Bass Chords",
+  "Generative Sequence", "Glassy FM Pad", "Glitch Percussion", "Goa Trance Lead", "Granular Cloud",
+  "Growl Bass", "Hardstyle Screech", "Hoover Stab", "Hybrid Strings", "Impact",
+  "Juno-106 Pad", "Jupiter-8 Strings", "Karplus-Strong", "Korg M1 Piano", "LFO-modulated Bass",
+  "Lo-fi Synth Keys", "Lush Ambient Pad", "Massive Wobble Bass", "Melodic Techno Arp", "Metallic Percussion",
+  "Minimoog Bass", "Modular Synth FX", "Moog Mother-32 Seq", "Neuro Bass", "Noise Sweep FX",
+  "OB-6 Pad", "Phase Distortion", "Physical Modeling", "Pink Noise", "Pluck Bass",
+  "Progressive Pluck", "Prophet-5 Brass", "Psytrance Bass", "PWM Strings", "Reaktor Glitch",
+  "Reese Bass", "Resonant Filter Sweep", "Riddim Bass", "Ring Modulator", "Riser",
+  "Sample & Hold Texture", "Sequenced Bassline", "Serum Wavetable", "SH-101 Lead", "SID Chip Sound",
+  "Sine Wave Sub Bass", "Spire Pluck", "Sub Drop", "Sub Phatty Bass", "Supersaw Lead",
+  "Sylenth1 Supersaw", "Sync Lead", "Synthwave Bass", "TB-303 Acid Line", "Tech House Stab",
+  "Tension Drone", "Trance Gate Pad", "Trap Lead", "U-He Zebra Pad", "Vaporwave Pad",
+  "Vector Synthesis", "Wavestation Vector", "Wavetable Pad", "White Noise", "Zaps & Blips"
+];
